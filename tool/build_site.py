@@ -7,7 +7,7 @@ EMAIL = 'codezun@gmail.com'
 DEV = 'Jose Zuniga'
 PKG = 'com.zomcobak.juego'
 MAIL = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
-DATE = {'es': '30 de diciembre de 2026', 'en': 'December 30, 2026'}
+DATE = {'es': '31 de diciembre de 2026', 'en': 'December 31, 2026'}
 GPRIV = {l: f'https://policies.google.com/privacy?hl={l}' for l in ('es', 'en')}
 GPART = {l: f'https://policies.google.com/technologies/partner-sites?hl={l}' for l in ('es', 'en')}
 GREF = {l: f'https://support.google.com/googleplay/answer/2479637?hl={l}' for l in ('es', 'en')}
@@ -86,7 +86,7 @@ Contacto: {MAIL}.</p>
     + card('Anuncios (Google AdMob)', f'''<p>Hay dos tipos de anuncios:</p>
 <ul>
 <li><strong>Con premio:</strong> son voluntarios. Los ves solo si tocas el botón para recibir algo a cambio.</li>
-<li><strong>Automáticos:</strong> pueden salir de vez en cuando después de morir. La compra «Quitar anuncios» los quita.</li>
+<li><strong>Automáticos:</strong> pueden salir de vez en cuando en las pausas del juego: al volver a intentarlo después de morir, al despertar después de dormir o al salir al menú. La compra «Quitar anuncios» los quita.</li>
 </ul>
 <p>Para mostrar y medir los anuncios y evitar fraudes, Google puede recopilar: el <strong>identificador de
 publicidad</strong> y otros identificadores del dispositivo, la <strong>dirección IP</strong> (que permite estimar una
@@ -135,7 +135,7 @@ explained below. The developer does not receive that data about individual playe
     + card('Ads (Google AdMob)', f'''<p>There are two kinds of ads:</p>
 <ul>
 <li><strong>Reward ads:</strong> these are voluntary. You only see one if you tap the button to get something in return.</li>
-<li><strong>Automatic ads:</strong> these may appear from time to time after you die. The “Remove ads” purchase removes them.</li>
+<li><strong>Automatic ads:</strong> these may appear from time to time during breaks in the game: when you try again after dying, when you wake up after sleeping, or when you exit to the menu. The “Remove ads” purchase removes them.</li>
 </ul>
 <p>To show and measure ads and prevent fraud, Google may collect: the <strong>advertising ID</strong> and other device
 identifiers, the <strong>IP address</strong> (which can be used to estimate an approximate location), technical and
@@ -176,7 +176,7 @@ Es gratis y contiene anuncios y compras opcionales. La sangre se puede quitar en
 <li>Los precios y el pago los maneja <strong>Google Play</strong>. Son compras únicas, no suscripciones.</li>
 <li><strong>Quitar anuncios, Paquete inicial, Trajes y Armas de lujo</strong> son para siempre y se pueden restaurar con
 la misma cuenta de Google Play.</li>
-<li><strong>Quitar anuncios</strong> quita los anuncios automáticos. Los de premio siguen, si los quieres ver.</li>
+<li><strong>Quitar anuncios</strong> quita los anuncios automáticos, que solo salen en las pausas. Los de premio siguen, si los quieres ver.</li>
 <li><strong>Caja de suministros:</strong> se puede comprar varias veces, de a una. Una vez abierta, se gasta y no se puede restaurar.</li>
 <li>Lo que se compra solo sirve dentro del juego y no se puede cambiar por dinero.</li>
 </ul>
@@ -198,7 +198,7 @@ contains ads and optional purchases. Blood can be turned off in Settings.</p>'''
 <li>Prices and payment are handled by <strong>Google Play</strong>. These are one-time purchases, not subscriptions.</li>
 <li><strong>Remove ads, Starter pack, Outfits and Luxury weapons</strong> are permanent and can be restored with the same
 Google Play account.</li>
-<li><strong>Remove ads</strong> removes automatic ads. Reward ads stay, if you want to watch them.</li>
+<li><strong>Remove ads</strong> removes automatic ads, which only appear during breaks. Reward ads stay, if you want to watch them.</li>
 <li><strong>Supply crate:</strong> can be bought many times, one at a time. Once opened it is used up and cannot be restored.</li>
 <li>Purchased content only works inside the game and cannot be exchanged for money.</li>
 </ul>
